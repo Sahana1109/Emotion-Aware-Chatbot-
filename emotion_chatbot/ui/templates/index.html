@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emotion-Aware Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="decor" aria-hidden="true">
+        <div class="orb a"></div>
+        <div class="orb b"></div>
+    </div>
+
+    <div class="sidebar" id="floating-sidebar" role="button" aria-label="Open reports">📊</div>
+
+    <aside class="left-drawer" id="left-drawer" aria-hidden="true">
+        <div class="left-sidebar-inner">
+            <button id="left-sidebar-close" class="left-sidebar-close" aria-label="Close">✕</button>
+            <h3>Quick Actions</h3>
+            <div class="left-actions">
+                <button id="open-reports-button" class="primary-btn">Open Reports</button>
+            </div>
+        </div>
+    </aside>
+    <div class="app">
+        <header class="app-header">
+            <h1>Emotion-Aware Chatbot</h1>
+            <p class="sub">I'm here to listen — speak or type anytime.</p>
+            <div style="margin-left:auto;display:flex;gap:8px;align-items:center;">
+                <button id="theme-toggle" class="secondary-btn" aria-label="Toggle light/dark theme">🌙</button>
+            </div>
+        </header>
+
+        <main class="layout">
+            <section class="panel chat-panel" aria-label="Chat panel">
+                <div id="chat-box" class="chat-box" aria-live="polite" role="log"></div>
+
+                <div class="input-row">
+                    <input id="text-input" type="text" placeholder="Type here (large text)" aria-label="Message input" />
+                    <button id="send-button" class="primary-btn" aria-label="Send message">Send</button>
+                </div>
+
+                <div id="status-text" class="status-text">Tap microphone to speak</div>
+                <div class="mic-wrap">
+                    <div class="wave" aria-hidden="true">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                    <button id="mic-button" class="mic-btn" aria-label="Record">🎤</button>
+                </div>
+            </section>
+
+            <aside class="panel sidebar" aria-label="Controls and reports">
+                <div class="control-group">
+                    <label for="emotion-backend" class="voice-label">Emotion model backend</label>
+                    <select id="emotion-backend">
+                        <option value="auto" selected>Auto (DL then ML fallback)</option>
+                        <option value="dl">Deep Learning (Transformer)</option>
+                        <option value="ml">Machine Learning (TF-IDF + sklearn)</option>
+                    </select>
+                    <p id="emotion-model-status">Checking emotion model status...</p>
+                </div>
+
+                <div class="control-group">
+                    <label for="voice-select" class="voice-label">Reply voice</label>
+                    <select id="voice-select"></select>
+                </div>
+
+                <div class="voice-clone-card">
+                    <label for="voice-sample" class="voice-label">Upload favourite voice sample</label>
+                    <input id="voice-sample" type="file" accept=".wav,.mp3,.m4a,.webm,.ogg" />
+                    <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                        <button id="upload-voice-button" class="primary-btn">Upload Voice</button>
+                        <label class="clone-toggle" style="margin:0;">
+                            <input id="use-cloned-voice" type="checkbox" />
+                            Use uploaded voice clone
+                        </label>
+                    </div>
+                    <p id="clone-status">No custom voice uploaded yet.</p>
+                </div>
+
+                <!-- Performance graphs removed per request -->
+            </aside>
+        </main>
+    </div>
+    <script src="/static/theme.js"></script>
+    <script src="/static/script.js"></script>
+</body>
+</html>

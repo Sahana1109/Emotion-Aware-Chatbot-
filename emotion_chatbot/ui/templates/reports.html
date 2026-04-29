@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emotion Reports</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="decor" aria-hidden="true">
+        <div class="orb a"></div>
+        <div class="orb b"></div>
+    </div>
+
+    <div class="app">
+        <header class="app-header">
+            <h1>Emotion Reports</h1>
+            <div style="margin-left:auto;display:flex;gap:8px;align-items:center;">
+                <button id="theme-toggle" class="secondary-btn" aria-label="Toggle light/dark theme">🌙</button>
+                <a href="/">Back to Chat</a>
+            </div>
+        </header>
+
+        <main class="layout">
+            <section class="panel report-panel">
+                <div class="control-group">
+                    <label for="report-user-id">User ID (optional)</label>
+                    <input id="report-user-id" placeholder="leave empty for all users" />
+                    <button id="save-user-id" class="secondary-btn">Save</button>
+                </div>
+
+                <div class="control-group">
+                    <label for="report-date">Daily report date</label>
+                    <input id="report-date" type="date" />
+                    <button id="load-daily" class="primary-btn">Load Daily</button>
+                </div>
+
+                <div class="chart-card panel">
+                    <canvas id="daily-chart" width="600" height="250"></canvas>
+                </div>
+
+                <div class="control-group">
+                    <label for="report-year">Year</label>
+                    <input id="report-year" type="number" min="2000" value="2026" />
+                    <label for="report-month">Month</label>
+                    <input id="report-month" type="number" min="1" max="12" value="4" />
+                    <button id="load-monthly" class="primary-btn">Load Monthly</button>
+                </div>
+
+                <div class="chart-card panel">
+                    <canvas id="monthly-chart" width="600" height="250"></canvas>
+                </div>
+
+                <div class="control-group">
+                    <label for="purge-days">Purge records older than (days)</label>
+                    <input id="purge-days" type="number" min="1" value="365" />
+                    <button id="purge-button" class="secondary-btn">Purge</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="/static/theme.js"></script>
+    <script src="/static/reports.js"></script>
+</body>
+</html>

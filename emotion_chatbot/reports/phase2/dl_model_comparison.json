@@ -1,0 +1,23 @@
+[
+  {
+    "Model": "TextCNN",
+    "Accuracy": 0.8965,
+    "Macro Precision": 0.8845689513788648,
+    "Macro Recall": 0.8588926948407433,
+    "Macro F1": 0.8704137518470514
+  },
+  {
+    "Model": "BiLSTM",
+    "Accuracy": 0.897,
+    "Macro Precision": 0.8614890819011589,
+    "Macro Recall": 0.8722282059637195,
+    "Macro F1": 0.8659786721052417
+  },
+  {
+    "Model": "MeanPool DNN",
+    "Accuracy": 0.8125,
+    "Macro Precision": 0.7835736528169711,
+    "Macro Recall": 0.7168732080599174,
+    "Macro F1": 0.7420339466442435
+  }
+]

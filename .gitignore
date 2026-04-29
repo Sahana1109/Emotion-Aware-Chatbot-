@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+*.pt
+*.joblib
+emotion_chatbot/.cache/
+emotion_chatbot/models/emotions.db
+emotion_chatbot/models/voice_samples/
+emotion_chatbot/ui/static/generated_audio/

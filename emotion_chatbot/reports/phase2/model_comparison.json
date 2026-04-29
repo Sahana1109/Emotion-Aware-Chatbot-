@@ -1,0 +1,23 @@
+[
+  {
+    "Model": "Logistic Regression",
+    "Accuracy": 0.8634375,
+    "Macro Precision": 0.8140233754540644,
+    "Macro Recall": 0.8636611508022537,
+    "Macro F1": 0.8345185732516108
+  },
+  {
+    "Model": "SVM",
+    "Accuracy": 0.8346875,
+    "Macro Precision": 0.8279938393527196,
+    "Macro Recall": 0.7676902990698163,
+    "Macro F1": 0.7925529810495942
+  },
+  {
+    "Model": "Random Forest",
+    "Accuracy": 0.8359375,
+    "Macro Precision": 0.834663639373491,
+    "Macro Recall": 0.7992788190431602,
+    "Macro F1": 0.814457324682324
+  }
+]

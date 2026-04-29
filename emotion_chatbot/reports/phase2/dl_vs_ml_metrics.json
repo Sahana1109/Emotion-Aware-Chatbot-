@@ -1,0 +1,16 @@
+[
+  {
+    "Backend": "DL (DistilRoBERTa)",
+    "Accuracy": 0.835,
+    "Macro Precision": 0.5830289983286943,
+    "Macro Recall": 0.6463751924758213,
+    "Macro F1": 0.6127585365235518
+  },
+  {
+    "Backend": "ML (Saved Best Model)",
+    "Accuracy": 0.8825,
+    "Macro Precision": 0.8402200331476192,
+    "Macro Recall": 0.8867637153904248,
+    "Macro F1": 0.8599144466348315
+  }
+]
